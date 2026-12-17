@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="208" viewBox="0 0 960 208" role="img" aria-labelledby="title">
+  <title id="title">Daiki Sudo — Software Engineer</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".25">
+      <stop stop-color="#16161e"/>
+      <stop offset=".48" stop-color="#1a1b2e"/>
+      <stop offset="1" stop-color="#292e58"/>
+    </linearGradient>
+    <radialGradient id="dusk" cx=".82" cy="1" r=".45">
+      <stop stop-color="#f7768e" stop-opacity=".68"/>
+      <stop offset=".5" stop-color="#bb9af7" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stars" width="157" height="93" patternUnits="userSpaceOnUse">
+      <path d="M14 52h2m22-31h2m52 54h2m40-34h2" stroke="#c0caf5" stroke-opacity=".52" stroke-width="2"/>
+      <path d="M79 8h1m-11 38h1m78 36h1M24 87h1" stroke="#c0caf5"/>
+    </pattern>
+    <pattern id="windows" width="39" height="24" patternUnits="userSpaceOnUse">
+      <path d="M4 5h4m5 0h4m13 8h4M4 21h4m14 0h4" stroke="#7aa2f7" stroke-width="3" opacity=".65"/>
+      <path d="M4 13h4m5 8h4m13-16h4" stroke="#ffcc91" stroke-width="3" opacity=".8"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="208" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="960" height="208" fill="url(#sky)"/>
+    <rect width="960" height="208" fill="url(#dusk)"/>
+    <path fill="url(#stars)" d="M426 0h534v208H426z"/>
+    <path fill="#ffdbad" d="M862 24a23 23 0 1 0 27 31 24 24 0 0 1-27-31"/>
+    <path fill="#c0caf5" d="m533 43 2 7 7 2-7 2-2 7-2-7-7-2 7-2zm263 38 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+
+    <!-- A branch and a merge above the skyline. -->
+    <g stroke-width="3.5" fill="#1a1b26" stroke-linecap="round">
+      <g stroke="#bb9af7">
+        <path fill="none" d="M581 103c43 0 37-59 80-59h40c43 0 37 59 80 59"/>
+        <circle cx="661" cy="44" r="8"/>
+        <circle cx="701" cy="44" r="8"/>
+      </g>
+      <g stroke="#7dcfff">
+        <path d="M501 103h372"/>
+        <circle cx="501" cy="103" r="8"/>
+        <circle cx="581" cy="103" r="8"/>
+        <circle cx="681" cy="103" r="8"/>
+        <circle cx="781" cy="103" r="8"/>
+      </g>
+      <circle cx="873" cy="103" r="16" stroke="#9ece6a"/>
+      <path d="m866 103 5 5 9-10" fill="none" stroke="#9ece6a" stroke-linejoin="round"/>
+    </g>
+
+    <path fill="#292e51" d="M413 208v-11h27v-10h24v-11h13v4h26v-16h29v12h10v-28h24v18h13v-12h25v16h34v-8h16v-22h25v12h21v25h32v-18h23v-20h15v17h34v15h29v-20h26v-17h15v18h24v-9h7v-16h18v24h37v57z"/>
+    <path fill="#161827" d="M467 208v-11h32v-9h39v4h25v-22h25v10h13v-44h9v-6h14v6h9v51h20v-15h31v10h19v-21h26v30h22v-11h22v-24h8v-4h19v4h7v21h24v-12h28v23h18v-27h23v13h21v-38h39v72z"/>
+    <path fill="url(#windows)" d="M567 176h17v29h-17zm37-34h25v63h-25zm54 35h22v28h-22zm49-11h18v39h-18zm70-4h26v43h-26zm58 8h20v35h-20zm46-4h15v39h-15zm44-24h30v63h-30z"/>
+    <path stroke="#161827" stroke-width="2" d="M616 130v-14m175 36v-21m154 5V94"/>
+    <path stroke="#f7768e" stroke-width="3" d="M615 116h3m172 15h3m151-37h3"/>
+
+    <g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+      <text x="48" y="99" font-family="Inter, Helvetica, Arial, sans-serif" font-size="72" letter-spacing="-2" font-weight="bold" fill="#e5eaff">Daiki Sudo</text>
+      <path d="m53 128 11 10-11 10m20 0h13" fill="none" stroke="#7dcfff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="105" y="148" font-size="29" fill="#c0caf5">Software Engineer</text>
+    </g>
+  </g>
+</svg>
